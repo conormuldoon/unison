@@ -35,7 +35,7 @@
   },
   "homepage": ".",
   "devDependencies": {
-    "@babel/core": "^7.0.0-0",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-proposal-class-properties": "^7.12.1",
     "@babel/plugin-syntax-typescript": "^7.12.1",
     "@babel/preset-env": "^7.12.7",
